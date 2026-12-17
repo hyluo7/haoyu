@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  color: #202834;
+  font: 17px/1.65 Arial, sans-serif;
+}
+main {
+  max-width: 720px;
+  margin: auto;
+  padding: 16vh 26px 40px;
+}
+header {
+  display: grid;
+  grid-template-columns: 1fr 170px;
+  align-items: center;
+  gap: 52px;
+}
+h1 { margin: 0; font-size: 36px; font-weight: 400; }
+p { margin: 8px 0 0; }
+.portrait {
+  background: linear-gradient(140deg, #e0f3f2, #a1c3d6);
+  border-radius: 50%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  font: italic 86px Georgia;
+  color: #234969;
+}
+@media (max-width: 670px) {
+  header { grid-template-columns: 1fr; gap: 20px; text-align: center; }
+  .portrait { grid-row: 1; width: 110px; margin: auto; font-size: 58px; }
+}
